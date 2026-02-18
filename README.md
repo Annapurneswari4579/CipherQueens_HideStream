@@ -1,58 +1,95 @@
-HideStream:
+📌 Overview
 
-Overview:
-HideStream is a Python desktop application for securely hiding secret messages in text, images, audio, and video files using steganography combined with AES encryption. The tool provides an intuitive graphical interface for encoding and decoding hidden messages in popular file formats, making it useful for privacy-focused communication and data protection.
+HideStream is a Python-based desktop application that enables users to securely hide secret messages inside text, image, audio, and video files using steganography combined with AES encryption.
 
-Project Structure:
+Unlike traditional encryption tools that only encrypt data, HideStream conceals the existence of the message itself, adding an extra layer of privacy and protection.
+
+This tool is designed for secure communication, privacy-focused messaging, and sensitive data protection.
+
+1.🚀 Key Features
+
+2.🔐 AES Symmetric Encryption (password-based security)
+
+3.🖼️ Image Steganography (PNG, JPG)
+
+4.🔊 Audio Steganography (WAV)
+
+5.🎥 Video Steganography (AVI, MP4)
+
+6.📄 Text File Data Hiding
+
+7.🖥️ Simple & User-Friendly Tkinter GUI
+
+8.🔄 Encode and Decode functionality
+
+9.⚠️ Error handling for incorrect passwords & unsupported formats
+
+🛠️ Technologies Used
+
+1.Python
+
+2.Tkinter – GUI development
+
+3.PyCryptodome – AES encryption
+
+4.NumPy – Data processing
+
+5.Wave – Audio processing
+
+6.OpenCV – Image & video processing
+
+PROJECT STRUCTURE
 
 hide_stream/
 │
-├── HideStream.py           # Main Tkinter application with all steganography/encryption logic
-├── audio.wav               # Sample input audio file
-├── audio_out.wav           # Output audio file (with/after hiding)
-├── image.jpg               # Sample input image file
-├── image_out.png           # Output image file (with/after hiding)
-├── text.txt                # Sample input text file
-├── text_out.txt            # Output text file (with/after hiding)
-├── video.avi               # Sample input video file
-├── video_out.avi           # Output video file (with/after hiding)
+├── HideStream.py       # Main Tkinter application
+├── audio.wav           # Sample input audio file
+├── audio_out.wav       # Output audio file
+├── image.jpg           # Sample input image file
+├── image_out.png       # Output image file
+├── text.txt            # Sample input text file
+├── text_out.txt        # Output text file
+├── video.avi           # Sample input video file
+├── video_out.avi       # Output video file
 
+⚙️ How It Works (Workflow)
 
-Technologies Used:
+1.User selects a supported file (text/image/audio/video)
 
-Python
-Tkinter (GUI)
-PyCryptodome (AES encryption)
-NumPy, wave (audio processing)
-OpenCV (image/video processing)
+2.User enters secret message and password
 
-Features:
+3.AES encrypts the message
 
-Steganography for text, images (PNG, JPG), audio (WAV), and video (AVI, MP4)
-AES symmetric encryption of hidden messages with user-supplied password
-Simple file selection and saving via graphical dialogs
-GUI-driven encode and decode workflows
+4.Encrypted message is embedded inside the selected media file
 
-Model Workflow:
+5.During decoding, password is verified
 
-Data selection from supported file types
-GUI-based input for message and password
-Encoding (hiding and encrypting) secret message in chosen file
-Decoding to recover messages using password
-Error handling for file types, password mismatches, and data size
+6.Original message is securely recovered
 
-How to Run:
-Clone this repo
+▶️ How to Run the Application
+1️⃣ Clone the repository
+git clone <your-repository-link>
 
-Install dependencies
-
-text
+2️⃣ Install dependencies
 pip install pycryptodome numpy opencv-python
-Run the application
 
-text
+3️⃣ Run the application
 python HideStream.py
-Use the GUI to select media type, encode or decode, choose files, and input secrets/passwords.
 
-Results:
-HideStream reliably hides and recovers encrypted data across text, image, audio, and video files, supporting privacy needs for a variety of use cases.
+🎯 Use Cases
+
+1.Secure private communication
+
+2.Confidential information sharing
+
+3.Digital privacy protection
+
+4.Academic cybersecurity demonstration
+
+5.Data hiding research projects
+
+📊 Results
+
+HideStream successfully hides and retrieves encrypted messages across multiple media formats while maintaining file usability and integrity.
+
+The system demonstrates secure multimedia steganography combined with strong encryption for enhanced privacy.
